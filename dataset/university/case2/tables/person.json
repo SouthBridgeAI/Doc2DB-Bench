@@ -13,7 +13,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_6"
+      "yearsInProgram": null
     },
     {
       "p_id": 428,
@@ -28,8 +28,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_4"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 131,
@@ -53,7 +53,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_3"
+      "yearsInProgram": null
     },
     {
       "p_id": 218,
@@ -61,7 +61,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_12"
+      "yearsInProgram": null
     },
     {
       "p_id": 181,
@@ -84,7 +84,7 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
+      "inPhase": null,
       "yearsInProgram": "Year_2"
     },
     {
@@ -93,13 +93,13 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_1"
+      "yearsInProgram": null
     },
     {
       "p_id": 29,
       "professor": 1,
       "student": 0,
-      "hasPosition": "Faculty_adj",
+      "hasPosition": null,
       "inPhase": "0",
       "yearsInProgram": "0"
     },
@@ -125,14 +125,14 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 62,
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
+      "inPhase": null,
       "yearsInProgram": "Year_2"
     },
     {
@@ -141,7 +141,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_2"
+      "yearsInProgram": null
     },
     {
       "p_id": 403,
@@ -149,7 +149,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_12"
+      "yearsInProgram": null
     },
     {
       "p_id": 319,
@@ -172,8 +172,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_3"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 213,
@@ -188,8 +188,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_4"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 201,
@@ -205,21 +205,21 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_2"
+      "yearsInProgram": null
     },
     {
       "p_id": 212,
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_7"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 349,
       "professor": 1,
       "student": 0,
-      "hasPosition": "Faculty_adj",
+      "hasPosition": null,
       "inPhase": "0",
       "yearsInProgram": "0"
     },
@@ -235,7 +235,7 @@
       "p_id": 293,
       "professor": 1,
       "student": 0,
-      "hasPosition": "Faculty_aff",
+      "hasPosition": null,
       "inPhase": "0",
       "yearsInProgram": "0"
     },
@@ -269,7 +269,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_6"
+      "yearsInProgram": null
     },
     {
       "p_id": 41,
@@ -277,7 +277,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 90,
@@ -308,7 +308,7 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
+      "inPhase": null,
       "yearsInProgram": "Year_1"
     },
     {
@@ -325,7 +325,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_4"
+      "yearsInProgram": null
     },
     {
       "p_id": 310,
@@ -356,7 +356,7 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
+      "inPhase": null,
       "yearsInProgram": "Year_6"
     },
     {
@@ -365,15 +365,15 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 94,
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_1"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 429,
@@ -404,16 +404,16 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_5"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 239,
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_4"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 352,
@@ -429,7 +429,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 368,
@@ -437,7 +437,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_4"
+      "yearsInProgram": null
     },
     {
       "p_id": 4,
@@ -452,8 +452,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_4"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 148,
@@ -469,7 +469,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_2"
+      "yearsInProgram": null
     },
     {
       "p_id": 88,
@@ -485,7 +485,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_3"
+      "yearsInProgram": null
     },
     {
       "p_id": 165,
@@ -500,8 +500,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_8"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 130,
@@ -525,7 +525,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 3,
@@ -541,7 +541,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_5"
+      "yearsInProgram": null
     },
     {
       "p_id": 397,
@@ -556,7 +556,7 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Pre_Quals",
+      "inPhase": null,
       "yearsInProgram": "Year_3"
     },
     {
@@ -564,8 +564,8 @@
       "professor": 0,
       "student": 1,
       "hasPosition": "0",
-      "inPhase": "Post_Generals",
-      "yearsInProgram": "Year_5"
+      "inPhase": null,
+      "yearsInProgram": null
     },
     {
       "p_id": 193,
@@ -573,7 +573,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Pre_Quals",
-      "yearsInProgram": "Year_1"
+      "yearsInProgram": null
     },
     {
       "p_id": 52,
@@ -629,7 +629,7 @@
       "student": 1,
       "hasPosition": "0",
       "inPhase": "Post_Quals",
-      "yearsInProgram": "Year_4"
+      "yearsInProgram": null
     },
     {
       "p_id": 102,

@@ -4,7 +4,7 @@
 "address": "496 Celaya Drive",
 "district": "Nagano",
 "city_id": null,
-"postal_code": "90797",
+"postal_code": null,
 "phone": "759586584889"
 },
 {
@@ -12,7 +12,7 @@
 "address": "1942 Ciparay Parkway",
 "district": "Cheju",
 "city_id": null,
-"postal_code": "82624",
+"postal_code": null,
 "phone": "978987363654"
 },
 {
@@ -20,7 +20,7 @@
 "address": "1485 Bratislava Place",
 "district": "Illinois",
 "city_id": null,
-"postal_code": "83183",
+"postal_code": null,
 "phone": "924663855568"
 },
 {
@@ -28,7 +28,7 @@
 "address": "1101 Bucuresti Boulevard",
 "district": "West Greece",
 "city_id": null,
-"postal_code": "97661",
+"postal_code": null,
 "phone": "199514580428"
 },
 {
@@ -36,7 +36,7 @@
 "address": "431 Xiangtan Avenue",
 "district": "Kerala",
 "city_id": null,
-"postal_code": "4854",
+"postal_code": null,
 "phone": "230250973122"
 },
 {
@@ -44,7 +44,7 @@
 "address": "816 Cayenne Parkway",
 "district": "Manab",
 "city_id": null,
-"postal_code": "93629",
+"postal_code": null,
 "phone": "282874611748"
 },
 {
@@ -52,7 +52,7 @@
 "address": "771 Yaound Manor",
 "district": "Sofala",
 "city_id": null,
-"postal_code": "86768",
+"postal_code": null,
 "phone": "245477603573"
 },
 {
@@ -60,7 +60,7 @@
 "address": "387 Mwene-Ditu Drive",
 "district": "Ahal",
 "city_id": null,
-"postal_code": "8073",
+"postal_code": null,
 "phone": "764477681869"
 },
 {
@@ -68,7 +68,7 @@
 "address": "401 Sucre Boulevard",
 "district": "New Hampshire",
 "city_id": null,
-"postal_code": "25007",
+"postal_code": null,
 "phone": "486395999608"
 },
 {
@@ -76,7 +76,7 @@
 "address": "758 Junan Lane",
 "district": "Gois",
 "city_id": null,
-"postal_code": "82639",
+"postal_code": null,
 "phone": "935448624185"
 },
 {
@@ -84,7 +84,7 @@
 "address": "1214 Hanoi Way",
 "district": "Nebraska",
 "city_id": null,
-"postal_code": "67055",
+"postal_code": null,
 "phone": "491001136577"
 },
 {
@@ -92,7 +92,7 @@
 "address": "1215 Pyongyang Parkway",
 "district": "Usak",
 "city_id": null,
-"postal_code": "25238",
+"postal_code": null,
 "phone": "646237101779"
 },
 {
@@ -100,7 +100,7 @@
 "address": "1823 Hoshiarpur Lane",
 "district": "Komi",
 "city_id": null,
-"postal_code": "33191",
+"postal_code": null,
 "phone": "307133768620"
 },
 {
@@ -108,7 +108,7 @@
 "address": "251 Florencia Drive",
 "district": "Michoacn de Ocampo",
 "city_id": null,
-"postal_code": "16119",
+"postal_code": null,
 "phone": "118011831565"
 },
 {
@@ -116,7 +116,7 @@
 "address": "1560 Jelets Boulevard",
 "district": "Shandong",
 "city_id": null,
-"postal_code": "77777",
+"postal_code": null,
 "phone": "189446090264"
 },
 {
@@ -124,7 +124,7 @@
 "address": "781 Shimonoseki Drive",
 "district": "Michoacn de Ocampo",
 "city_id": null,
-"postal_code": "95444",
+"postal_code": null,
 "phone": "632316273199"
 },
 {
@@ -132,7 +132,7 @@
 "address": "43 Vilnius Manor",
 "district": "Colorado",
 "city_id": null,
-"postal_code": "79814",
+"postal_code": null,
 "phone": "484500282381"
 },
 {
@@ -140,7 +140,7 @@
 "address": "1 Valle de Santiago Avenue",
 "district": "Apulia",
 "city_id": null,
-"postal_code": "86208",
+"postal_code": null,
 "phone": "465897838272"
 },
 {
@@ -148,7 +148,7 @@
 "address": "98 Stara Zagora Boulevard",
 "district": "Valle",
 "city_id": null,
-"postal_code": "76448",
+"postal_code": null,
 "phone": "610173756082"
 },
 {
@@ -156,7 +156,7 @@
 "address": "608 Birgunj Parkway",
 "district": "Taipei",
 "city_id": null,
-"postal_code": "400",
+"postal_code": null,
 "phone": "627425618482"
 },
 {
@@ -164,7 +164,7 @@
 "address": "898 Belm Manor",
 "district": "Free State",
 "city_id": null,
-"postal_code": "49757",
+"postal_code": null,
 "phone": "707169393853"
 },
 {
@@ -172,7 +172,7 @@
 "address": "1747 Rustenburg Place",
 "district": "Bihar",
 "city_id": 110,
-"postal_code": "51369",
+"postal_code": null,
 "phone": "442673923363"
 },
 {
@@ -180,7 +180,7 @@
 "address": "1337 Lincoln Parkway",
 "district": "Saitama",
 "city_id": null,
-"postal_code": "99457",
+"postal_code": null,
 "phone": "597815221267"
 },
 {
@@ -188,7 +188,7 @@
 "address": "1061 Ede Avenue",
 "district": "Southern Tagalog",
 "city_id": null,
-"postal_code": "57810",
+"postal_code": null,
 "phone": "333390595558"
 },
 {
@@ -196,7 +196,7 @@
 "address": "1917 Kumbakonam Parkway",
 "district": "Vojvodina",
 "city_id": null,
-"postal_code": "11892",
+"postal_code": null,
 "phone": "698182547686"
 },
 {
@@ -204,7 +204,7 @@
 "address": "692 Joliet Street",
 "district": "Attika",
 "city_id": null,
-"postal_code": "83579",
+"postal_code": null,
 "phone": "448477190408"
 },
 {
@@ -212,7 +212,7 @@
 "address": "203 Tambaram Street",
 "district": "Buenos Aires",
 "city_id": null,
-"postal_code": "73942",
+"postal_code": null,
 "phone": "411549550611"
 },
 {
@@ -220,7 +220,7 @@
 "address": "185 Novi Sad Place",
 "district": "Bern",
 "city_id": null,
-"postal_code": "41778",
+"postal_code": null,
 "phone": "904253967161"
 },
 {
@@ -228,7 +228,7 @@
 "address": "1331 Usak Boulevard",
 "district": "Vaud",
 "city_id": null,
-"postal_code": "61960",
+"postal_code": null,
 "phone": "145308717464"
 },
 {
@@ -236,7 +236,7 @@
 "address": "850 Salala Loop",
 "district": "Kitaa",
 "city_id": null,
-"postal_code": "10800",
+"postal_code": null,
 "phone": "403404780639"
 },
 {

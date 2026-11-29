@@ -1,6 +1,6 @@
 [
-{"DNO": 10, "Division": "AS", "DName": "History of Art", "Room": "268", "Building": "Mergenthaler", "DPhone": 7117},
-{"DNO": 20, "Division": "AS", "DName": "Biology", "Room": "144", "Building": "Mudd", "DPhone": 7330},
+{"DNO": 10, "Division": "AS", "DName": "History of Art", "Room": null, "Building": "Mergenthaler", "DPhone": 7117},
+{"DNO": 20, "Division": "AS", "DName": "Biology", "Room": null, "Building": "Mudd", "DPhone": 7330},
 {"DNO": 30, "Division": "AS", "DName": "Chemistry", "Room": "113", "Building": "Remsen", "DPhone": 7429},
 {"DNO": 40, "Division": "AS", "DName": "Classics", "Room": "121", "Building": "Gilman", "DPhone": 7556},
 {"DNO": 50, "Division": "AS", "DName": "Cognitive Science", "Room": "381", "Building": "Krieger", "DPhone": 7119},

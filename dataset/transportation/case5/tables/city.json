@@ -43,7 +43,7 @@
 {"city_id": 444, "city_name": "Sterling Heights", "state": "Michigan", "population": 124471, "area": 36.6},
 {"city_id": 453, "city_name": "Fairfield", "state": "California", "population": 96178, "area": 37.7},
 {"city_id": 457, "city_name": "Joliet", "state": "Illinois", "population": 106221, "area": 38.1},
-{"city_id": 458, "city_name": "Aurora IL", "state": "Illinois", "population": 142990, "area": 38.5},
+{"city_id": 458, "city_name": null, "state": "Illinois", "population": 142990, "area": 38.5},
 {"city_id": 468, "city_name": "Lake Charles", "state": "Louisiana", "population": 71757, "area": 40.2},
 {"city_id": 473, "city_name": "Evansville", "state": "Indiana", "population": 121582, "area": 40.7},
 {"city_id": 480, "city_name": "Cary", "state": "North Carolina", "population": 94536, "area": 42.1},

@@ -9,7 +9,7 @@
 "o_totalprice": 181080.34
 },
 {
-"o_orderdate": "1995-12-15",
+"o_orderdate": null,
 "o_orderkey": 2499748,
 "o_custkey": 8734,
 "o_orderpriority": "3-MEDIUM",
@@ -18,7 +18,7 @@
 "o_totalprice": 235368.04
 },
 {
-"o_orderdate": "1995-10-10",
+"o_orderdate": null,
 "o_orderkey": 5110915,
 "o_custkey": 8734,
 "o_orderpriority": "3-MEDIUM",
@@ -274,7 +274,7 @@
 "o_orderkey": 345317,
 "o_custkey": 40624,
 "o_orderpriority": "3-MEDIUM",
-"o_clerk": "Clerk#000000588",
+"o_clerk": null,
 "o_orderstatus": "O",
 "o_totalprice": 319293.34
 },
@@ -319,7 +319,7 @@
 "o_orderkey": 757636,
 "o_custkey": 112390,
 "o_orderpriority": "3-MEDIUM",
-"o_clerk": "Clerk#000000155",
+"o_clerk": null,
 "o_orderstatus": "O",
 "o_totalprice": 222422.15
 },

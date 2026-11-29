@@ -53,7 +53,7 @@
       "name": "Torre New York Life",
       "City": "Mexico City",
       "Height": 50,
-      "Stories": 6,
+      "Stories": null,
       "Status": "under construction"
     },
     {

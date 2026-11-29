@@ -28,7 +28,7 @@
     {
       "ProductID": 299,
       "Name": "Road-250 Black, 48",
-      "Price": 2443.35
+      "Price": null
     },
     {
       "ProductID": 205,
@@ -48,7 +48,7 @@
     {
       "ProductID": 71,
       "Name": "Hex Nut 3",
-      "Price": 156.8
+      "Price": null
     },
     {
       "ProductID": 261,
@@ -133,7 +133,7 @@
     {
       "ProductID": 196,
       "Name": "LL Spindle/Axle",
-      "Price": 418.4
+      "Price": null
     },
     {
       "ProductID": 481,
@@ -253,7 +253,7 @@
     {
       "ProductID": 2,
       "Name": "Bearing Ball",
-      "Price": 0.8
+      "Price": null
     },
     {
       "ProductID": 469,
@@ -273,7 +273,7 @@
     {
       "ProductID": 504,
       "Name": "Road-750 Black, 52",
-      "Price": 539.99
+      "Price": null
     },
     {
       "ProductID": 257,
@@ -373,7 +373,7 @@
     {
       "ProductID": 1,
       "Name": "Adjustable Race",
-      "Price": 1.6
+      "Price": null
     },
     {
       "ProductID": 307,
@@ -618,7 +618,7 @@
     {
       "ProductID": 179,
       "Name": "Reflector",
-      "Price": 910.8
+      "Price": null
     },
     {
       "ProductID": 183,
@@ -688,7 +688,7 @@
     {
       "ProductID": 259,
       "Name": "Road-450 Red, 58",
-      "Price": 1457.99
+      "Price": null
     },
     {
       "ProductID": 264,
@@ -813,7 +813,7 @@
     {
       "ProductID": 464,
       "Name": "Touring-3000 Blue, 58",
-      "Price": 742.35
+      "Price": null
     },
     {
       "ProductID": 479,

@@ -51,7 +51,7 @@
     {
       "EmployeeID": 9,
       "FirstName": "Burt",
-      "MiddleInitial": "r",
+      "MiddleInitial": null,
       "LastName": "Gringlesby"
     },
     {

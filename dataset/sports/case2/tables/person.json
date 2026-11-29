@@ -26,7 +26,7 @@
 {"id": 128, "full_name": "Soulmaz Abbasi Azad", "gender": "F", "height": 173, "weight": 60},
 {"id": 70732, "full_name": "Richard Lorton Liversedge", "gender": "M", "height": 182, "weight": 78},
 {"id": 113122, "full_name": "Song Jae-Geun", "gender": "M", "height": 0, "weight": 0},
-{"id": 61725, "full_name": "Maria Kobyliska (-Rogaczewska)", "gender": "F", "height": 177, "weight": 70},
+{"id": 61725, "full_name": "Maria Kobyliska (-Rogaczewska)", "gender": "F", "height": null, "weight": 70},
 {"id": 7075, "full_name": "Glenys Bakker", "gender": "F", "height": 170, "weight": 73},
 {"id": 45495, "full_name": "Han Yeong-Hui", "gender": "F", "height": 170, "weight": 51},
 {"id": 68958, "full_name": "Roman Leek", "gender": "M", "height": 178, "weight": 65},

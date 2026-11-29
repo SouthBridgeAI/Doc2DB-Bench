@@ -63,7 +63,7 @@
     {"ID": 4860570, "Name": "Christopher Morris", "SEX": "F", "Birthday": "1978-02-23", "Description": "1997-08-20", "First Date": "1992-09-24", "Admission": "-", "Diagnosis": "SJS"},
     {"ID": 3696662, "Name": "Joyce Morales", "SEX": "M", "Birthday": "1986-12-02", "Description": "1998-06-22", "First Date": "1998-06-19", "Admission": "-", "Diagnosis": "Reiter's syndrome susp"},
     {"ID": 4220679, "Name": "Virginia Murphy", "SEX": "F", "Birthday": "1948-09-27", "Description": "1994-02-08", "First Date": "1992-12-11", "Admission": "+", "Diagnosis": "SLE"},
-    {"ID": 1462119, "Name": "Victoria Cook", "SEX": "F", "Birthday": "1969-03-05", "Description": "1992-10-29", "First Date": null, "Admission": "-", "Diagnosis": "BEHCET-vasculo"},
+    {"ID": 1462119, "Name": "Victoria Cook", "SEX": "F", "Birthday": "1969-03-05", "Description": "1992-10-29", "First Date": null, "Admission": "-", "Diagnosis": null},
     {"ID": 3223244, "Name": "Kelly Rogers", "SEX": "F", "Birthday": "1969-09-09", "Description": "1994-02-08", "First Date": "1984-09-20", "Admission": "+", "Diagnosis": "SLE, APS"},
     {"ID": 5621949, "Name": "Daniel Gutierrez", "SEX": "F", "Birthday": "1957-03-27", "Description": "1997-07-29", "First Date": "1997-05-09", "Admission": "+", "Diagnosis": "APS susp"},
     {"ID": 3129409, "Name": "Lauren Ortiz", "SEX": "M", "Birthday": "1980-08-07", "Description": "1991-08-12", "First Date": null, "Admission": "-", "Diagnosis": "SJS"},

@@ -33,7 +33,7 @@
     {
       "building_id": 11,
       "company_id": 5,
-      "move_in_year": 2027
+      "move_in_year": null
     },
     {
       "building_id": 7,
@@ -48,7 +48,7 @@
     {
       "building_id": 3,
       "company_id": 9,
-      "move_in_year": 2029
+      "move_in_year": null
     },
     {
       "building_id": 10,
@@ -58,7 +58,7 @@
     {
       "building_id": 6,
       "company_id": 9,
-      "move_in_year": 2022
+      "move_in_year": null
     },
     {
       "building_id": 8,
@@ -73,12 +73,12 @@
     {
       "building_id": 3,
       "company_id": 11,
-      "move_in_year": 2020
+      "move_in_year": null
     },
     {
       "building_id": 2,
       "company_id": 11,
-      "move_in_year": 2025
+      "move_in_year": null
     }
   ],
   "capability_assignments": {

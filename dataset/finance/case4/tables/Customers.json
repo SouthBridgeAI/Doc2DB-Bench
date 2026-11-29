@@ -519,7 +519,7 @@
     {
       "CustomerID": 2169,
       "FirstName": "Benjamin",
-      "MiddleInitial": "J",
+      "MiddleInitial": null,
       "LastName": "Chen"
     },
     {
@@ -783,7 +783,7 @@
     {
       "CustomerID": 6800,
       "FirstName": "Faith",
-      "MiddleInitial": "L",
+      "MiddleInitial": null,
       "LastName": "Patterson"
     },
     {

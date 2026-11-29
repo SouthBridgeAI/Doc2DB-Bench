@@ -41,7 +41,7 @@
   {"book_id": 3644, "title": "Another Bullshit Night in Suck City", "isbn13": "9780393329407", "language_id": 1, "num_pages": 347, "publication_date": "2005-09-12", "publisher_id": 1478},
   {"book_id": 3731, "title": "Oscar Wilde", "isbn13": "9780394759845", "language_id": 1, "num_pages": 736, "publication_date": "1988-11-05", "publisher_id": 970},
   {"book_id": 4836, "title": "Naked Conversations: How Blogs Are Changing the Way Businesses Talk with Customers", "isbn13": "9780471747192", "language_id": 1, "num_pages": 251, "publication_date": "2006-01-01", "publisher_id": 33},
-  {"book_id": 5228, "title": "Switch on the Night", "isbn13": "9780553112443", "language_id": 2, "num_pages": 40, "publication_date": "2004-09-14", "publisher_id": 887},
+  {"book_id": 5228, "title": "Switch on the Night", "isbn13": "9780553112443", "language_id": 2, "num_pages": 40, "publication_date": null, "publisher_id": 887},
   {"book_id": 5947, "title": "The Writer of Modern Life: Essays on Charles Baudelaire", "isbn13": "9780674022874", "language_id": 1, "num_pages": 307, "publication_date": "2006-11-01", "publisher_id": 1586},
   {"book_id": 6276, "title": "Underworld", "isbn13": "9780684848150", "language_id": 1, "num_pages": 827, "publication_date": "1998-07-09", "publisher_id": 681},
   {"book_id": 6296, "title": "The Life of Our Lord: Written for His Children During the Years 1846 to 1849", "isbn13": "9780684865379", "language_id": 1, "num_pages": 128, "publication_date": "1999-11-09", "publisher_id": 1373},

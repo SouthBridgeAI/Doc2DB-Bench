@@ -96,7 +96,7 @@
     "p_container": "WRAP BAG",
     "p_mfgr": "Manufacturer#3",
     "p_retailprice": 1625.65,
-    "p_comment": "unusual even"
+    "p_comment": null
   },
   {
     "p_partkey": 77589,
@@ -140,7 +140,7 @@
     "p_container": "JUMBO DRUM",
     "p_mfgr": "Manufacturer#2",
     "p_retailprice": 1113.1,
-    "p_comment": "accounts nag s"
+    "p_comment": null
   },
   {
     "p_partkey": 114244,
@@ -151,7 +151,7 @@
     "p_container": "WRAP PKG",
     "p_mfgr": "Manufacturer#4",
     "p_retailprice": 1258.24,
-    "p_comment": "blithely even depths ca"
+    "p_comment": null
   },
   {
     "p_partkey": 118892,
@@ -162,7 +162,7 @@
     "p_container": "MED BAG",
     "p_mfgr": "Manufacturer#1",
     "p_retailprice": 1910.89,
-    "p_comment": "furiously"
+    "p_comment": null
   },
   {
     "p_partkey": 132822,
@@ -283,7 +283,7 @@
     "p_container": "SM CAN",
     "p_mfgr": "Manufacturer#4",
     "p_retailprice": 1803.71,
-    "p_comment": "express pinto be"
+    "p_comment": null
   },
   {
     "p_partkey": 196918,
@@ -327,6 +327,6 @@
     "p_container": "LG JAR",
     "p_mfgr": "Manufacturer#2",
     "p_retailprice": 1453.35,
-    "p_comment": "quickly express "
+    "p_comment": null
   }
 ]

@@ -34,7 +34,7 @@
 "name": "Frances Conroy",
 "birthdate": "1953-03-15",
 "birth_name": "Frances Hardman Conroy",
-"birth_place": "Monroe",
+"birth_place": null,
 "birth_region": "Georgia",
 "birth_country": "USA",
 "height_meters": 1.7
@@ -87,7 +87,7 @@
 "birth_place": "Washington",
 "birth_region": "District of Columbia",
 "birth_country": "USA",
-"height_meters": 1.96
+"height_meters": null
 },
 {
 "person_id": "nm0696463",
@@ -197,7 +197,7 @@
 "birth_place": "Hyannis",
 "birth_region": "Massachusetts",
 "birth_country": "USA",
-"height_meters": 1.61
+"height_meters": null
 },
 {
 "person_id": "nm0001832",

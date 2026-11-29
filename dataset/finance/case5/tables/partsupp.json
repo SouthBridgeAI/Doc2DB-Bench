@@ -3,7 +3,7 @@
     "ps_partkey": 74651,
     "ps_suppkey": 8984,
     "ps_supplycost": 361.17,
-    "ps_availqty": 8817
+    "ps_availqty": null
   },
   {
     "ps_partkey": 173304,
@@ -117,7 +117,7 @@
     "ps_partkey": 155463,
     "ps_suppkey": 8523,
     "ps_supplycost": 448.88,
-    "ps_availqty": 838
+    "ps_availqty": null
   },
   {
     "ps_partkey": 155635,

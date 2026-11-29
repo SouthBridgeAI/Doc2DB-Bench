@@ -8,7 +8,7 @@
 "rental_rate": 0.99,
 "length": 100,
 "replacement_cost": 9.99,
-"rating": "R",
+"rating": null,
 "special_features": "Deleted Scenes"
 },
 {
@@ -224,7 +224,7 @@
 "rental_rate": 2.99,
 "length": 79,
 "replacement_cost": 15.99,
-"rating": "PG-13",
+"rating": null,
 "special_features": "Trailers,Commentaries,Behind the Scenes"
 },
 {
@@ -236,7 +236,7 @@
 "rental_rate": 4.99,
 "length": 89,
 "replacement_cost": 22.99,
-"rating": "R",
+"rating": null,
 "special_features": "Deleted Scenes,Behind the Scenes"
 },
 {
@@ -428,7 +428,7 @@
 "rental_rate": 2.99,
 "length": 122,
 "replacement_cost": 27.99,
-"rating": "PG-13",
+"rating": null,
 "special_features": "Trailers,Commentaries,Deleted Scenes,Behind the Scenes"
 },
 {
@@ -440,7 +440,7 @@
 "rental_rate": 2.99,
 "length": 68,
 "replacement_cost": 13.99,
-"rating": "PG-13",
+"rating": null,
 "special_features": "Trailers,Commentaries"
 },
 {
