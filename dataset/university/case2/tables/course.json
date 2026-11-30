@@ -137,7 +137,7 @@
     },
     {
       "course_id": 0,
-      "courseLevel": "Level_500"
+      "courseLevel": null
     },
     {
       "course_id": 24,
@@ -253,7 +253,7 @@
     },
     {
       "course_id": 153,
-      "courseLevel": "Level_500"
+      "courseLevel": null
     },
     {
       "course_id": 103,

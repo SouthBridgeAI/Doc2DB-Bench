@@ -36,7 +36,7 @@
       "Day": 17,
       "Lang": "en",
       "IsReshare": "TRUE",
-      "Reach": 7,
+      "Reach": null,
       "RetweetCount": 23,
       "Likes": 0,
       "Klout": 0,
@@ -85,7 +85,7 @@
       "RetweetCount": 0,
       "Likes": 0,
       "Klout": 57,
-      "Sentiment": 4.0,
+      "Sentiment": null,
       "LocationID": 3741,
       "UserID": "tw-4339900392"
     },
@@ -280,7 +280,7 @@
       "RetweetCount": 0,
       "Likes": 0,
       "Klout": 59,
-      "Sentiment": -0.5,
+      "Sentiment": null,
       "LocationID": 1831,
       "UserID": "tw-3328064230"
     },
@@ -325,7 +325,7 @@
       "RetweetCount": 0,
       "Likes": 0,
       "Klout": 47,
-      "Sentiment": 1.0,
+      "Sentiment": null,
       "LocationID": 468,
       "UserID": "tw-2211429601"
     },
@@ -397,7 +397,7 @@
       "Lang": "en",
       "IsReshare": "TRUE",
       "Reach": 164,
-      "RetweetCount": 4,
+      "RetweetCount": null,
       "Likes": 0,
       "Klout": 37,
       "Sentiment": 0.0,
@@ -415,7 +415,7 @@
       "RetweetCount": 16,
       "Likes": 0,
       "Klout": 27,
-      "Sentiment": 1.0,
+      "Sentiment": null,
       "LocationID": 3836,
       "UserID": "tw-1726063478"
     },

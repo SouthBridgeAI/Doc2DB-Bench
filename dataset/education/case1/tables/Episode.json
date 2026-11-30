@@ -74,7 +74,7 @@
 "title": "Venom",
 "air_date": "1998-11-18",
 "rating": 7.7,
-"votes": 183
+"votes": null
 },
 {
 "episode_id": "tt0629391",
@@ -84,8 +84,8 @@
 "number_in_series": 189,
 "title": "Punk",
 "air_date": "1998-11-25",
-"rating": 8.2,
-"votes": 203
+"rating": null,
+"votes": null
 },
 {
 "episode_id": "tt0629477",
@@ -107,7 +107,7 @@
 "title": "Hate",
 "air_date": "1999-01-06",
 "rating": 7.8,
-"votes": 174
+"votes": null
 },
 {
 "episode_id": "tt0629394",
@@ -117,7 +117,7 @@
 "number_in_series": 192,
 "title": "Ramparts",
 "air_date": "1999-01-13",
-"rating": 8.0,
+"rating": null,
 "votes": 181
 },
 {
@@ -184,7 +184,7 @@
 "title": "Shield",
 "air_date": "1999-03-24",
 "rating": 7.6,
-"votes": 156
+"votes": null
 },
 {
 "episode_id": "tt0629321",
@@ -206,7 +206,7 @@
 "title": "Tabula Rasa",
 "air_date": "1999-04-20",
 "rating": 8.1,
-"votes": 190
+"votes": null
 },
 {
 "episode_id": "tt0629248",

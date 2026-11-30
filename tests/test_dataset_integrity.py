@@ -117,6 +117,7 @@ def test_ground_truth_foreign_keys_point_to_existing_rows(evaluator, case):
 
 
 # Cases that deliberately share one database, rendered in different document styles (README, #19 report 018).
+# Each nulls the cells its own documents never give, so their ground truths are not identical.
 SAME_DATABASE_RENDERED_TWICE = [["medical/case2", "medical/case3"]]
 
 
@@ -125,7 +126,17 @@ def test_no_two_cases_share_the_same_ground_truth(evaluator):
     for case in CASES:
         digest = hashlib.sha256(json.dumps(ground_truth(evaluator, case), sort_keys=True).encode()).hexdigest()
         seen.setdefault(digest, []).append(case)
-    assert [cases for cases in seen.values() if len(cases) > 1] == SAME_DATABASE_RENDERED_TWICE
+    assert [cases for cases in seen.values() if len(cases) > 1] == []
+
+
+@pytest.mark.parametrize("cases", SAME_DATABASE_RENDERED_TWICE)
+def test_cases_sharing_a_database_agree_wherever_both_give_a_value(evaluator, cases):
+    first, *others = [ground_truth(evaluator, c) for c in cases]
+    for other in others:
+        assert {t: [sorted(r) for r in rows] for t, rows in first.items()} == \
+            {t: [sorted(r) for r in rows] for t, rows in other.items()}  # same tables, rows and columns
+        assert [(t, i, k) for t, rows in first.items() for i, r in enumerate(rows) for k, v in r.items()
+                if v is not None and other[t][i][k] is not None and v != other[t][i][k]] == []
 
 
 @pytest.mark.parametrize("cases", SAME_DATABASE_RENDERED_TWICE)

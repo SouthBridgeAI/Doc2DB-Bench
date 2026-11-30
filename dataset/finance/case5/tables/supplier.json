@@ -25,7 +25,7 @@
 "s_nationkey": 9,
 "s_name": "Supplier#000004931",
 "s_phone": "789-394-4058",
-"s_acctbal": 6296.43
+"s_acctbal": null
 },
 {
 "s_suppkey": 775,
@@ -46,7 +46,7 @@
 "s_nationkey": 21,
 "s_name": "Supplier#000000644",
 "s_phone": "215-250-1782",
-"s_acctbal": 1070.42
+"s_acctbal": null
 },
 {
 "s_suppkey": 3777,
@@ -116,7 +116,7 @@
 "s_nationkey": 1,
 "s_name": "Supplier#000009827",
 "s_phone": "904-559-5079",
-"s_acctbal": 2555.74
+"s_acctbal": null
 },
 {
 "s_suppkey": 7417,
@@ -193,7 +193,7 @@
 "s_nationkey": 6,
 "s_name": "Supplier#000002140",
 "s_phone": "192-246-6332",
-"s_acctbal": 2162.75
+"s_acctbal": null
 },
 {
 "s_suppkey": 5730,
@@ -214,7 +214,7 @@
 "s_nationkey": 18,
 "s_name": "Supplier#000006575",
 "s_phone": "565-676-5858",
-"s_acctbal": 1285.37
+"s_acctbal": null
 },
 {
 "s_suppkey": 3569,
@@ -256,7 +256,7 @@
 "s_nationkey": 21,
 "s_name": "Supplier#000009382",
 "s_phone": "749-931-2350",
-"s_acctbal": 2284.46
+"s_acctbal": null
 },
 {
 "s_suppkey": 3574,
@@ -326,7 +326,7 @@
 "s_nationkey": 7,
 "s_name": "Supplier#000004032",
 "s_phone": "672-585-2505",
-"s_acctbal": 9141.65
+"s_acctbal": null
 },
 {
 "s_suppkey": 1527,
@@ -347,6 +347,6 @@
 "s_nationkey": 24,
 "s_name": "Supplier#000005659",
 "s_phone": "684-768-8306",
-"s_acctbal": 6527.96
+"s_acctbal": null
 }
 ]

@@ -25,7 +25,7 @@
     },
     {
       "address_id": 4,
-      "line_1_number_building": "01868 Laverna Green",
+      "line_1_number_building": null,
       "city": "Lake Floyd",
       "zip_postcode": "041",
       "state_province_county": "Oklahoma",
@@ -59,7 +59,7 @@
       "address_id": 8,
       "line_1_number_building": "2676 Connelly Islands Apt. 199",
       "city": "West Kaiatown",
-      "zip_postcode": "770",
+      "zip_postcode": null,
       "state_province_county": "Oregon",
       "country": "USA"
     },
@@ -105,7 +105,7 @@
     },
     {
       "address_id": 14,
-      "line_1_number_building": "794 Doyle Lake Apt. 531",
+      "line_1_number_building": null,
       "city": "West Muriel",
       "zip_postcode": "571",
       "state_province_county": "Vermont",

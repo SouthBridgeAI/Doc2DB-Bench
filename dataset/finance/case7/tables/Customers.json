@@ -5,7 +5,7 @@
       "customer_number": "456",
       "customer_name": "Kayley",
       "customer_address": "636 Chanelle Isle Apt. 846",
-      "customer_phone": "+87(9)5279161988",
+      "customer_phone": null,
       "customer_email": "antonette73@example.com"
     },
     {
@@ -14,7 +14,7 @@
       "customer_number": "553",
       "customer_name": "Sterling",
       "customer_address": "12174 Boyer Crossroad",
-      "customer_phone": "896.685.8228x2786",
+      "customer_phone": null,
       "customer_email": "stroman.chadd@example.net"
     },
     {
@@ -50,7 +50,7 @@
       "customer_number": "838",
       "customer_name": "Cheyenne",
       "customer_address": "058 Ben Street Apt. 034",
-      "customer_phone": "009-136-4509x19635",
+      "customer_phone": null,
       "customer_email": "rhayes@example.org"
     },
     {
@@ -68,7 +68,7 @@
       "customer_number": "564",
       "customer_name": "Brenna",
       "customer_address": "440 Aiden Ports",
-      "customer_phone": "1-271-345-4681x1131",
+      "customer_phone": null,
       "customer_email": "macy.huel@example.org"
     },
     {
@@ -77,7 +77,7 @@
       "customer_number": "525",
       "customer_name": "Lela",
       "customer_address": "13256 Valentina Valleys Suite 292",
-      "customer_phone": "838.718.8618x23239",
+      "customer_phone": null,
       "customer_email": "vandervort.helena@example.org"
     },
     {

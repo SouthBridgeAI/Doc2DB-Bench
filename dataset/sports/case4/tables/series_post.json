@@ -27,7 +27,7 @@
 "tmIDWinner": "POR",
 "tmIDLoser": "LAL",
 "W": 4,
-"L": 0
+"L": null
 },
 {
 "id": 472,
@@ -246,7 +246,7 @@
 "series": "L",
 "tmIDWinner": "BOS",
 "tmIDLoser": "IND",
-"W": 3,
+"W": null,
 "L": 0
 },
 {

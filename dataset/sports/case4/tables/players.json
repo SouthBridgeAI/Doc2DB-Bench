@@ -131,7 +131,7 @@
 "college": "UTEP",
 "birthDate": "1969-02-19",
 "birthCity": "Chicago",
-"highSchool": "Percy L. Julian",
+"highSchool": null,
 "race": "B"
 },
 {
@@ -514,7 +514,7 @@
 "firstName": "Robert",
 "middleName": "Edris",
 "lastName": "Davies",
-"nameNick": "Bob, Harrisburg Houdini, Li'l Abner",
+"nameNick": null,
 "pos": "G-F",
 "height": 73.0,
 "weight": 175,
@@ -581,7 +581,7 @@
 "college": "Morehead State",
 "birthDate": "1989-11-19",
 "birthCity": "Newark",
-"highSchool": "Technology",
+"highSchool": null,
 "race": "B"
 },
 {
@@ -679,7 +679,7 @@
 "firstName": "Clyde",
 "middleName": "Edward",
 "lastName": "Lovellette",
-"nameNick": "The Boomer, Boom-Boom & others",
+"nameNick": null,
 "pos": "C-F",
 "height": 81.0,
 "weight": 230,
@@ -761,7 +761,7 @@
 "college": "Southern (LA)",
 "birthDate": "1969-12-20",
 "birthCity": "Baton Rouge",
-"highSchool": "Southern Univ. Lab",
+"highSchool": null,
 "race": "B"
 },
 {

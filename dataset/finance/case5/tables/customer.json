@@ -21,7 +21,7 @@
 "c_nationkey": 24,
 "c_name": "Customer#000116968",
 "c_phone": "803-888-3199",
-"c_acctbal": -252.04
+"c_acctbal": null
 },
 {
 "c_custkey": 112390,
@@ -213,7 +213,7 @@
 "c_nationkey": 17,
 "c_name": "Customer#000076384",
 "c_phone": "671-309-5708",
-"c_acctbal": -266.99
+"c_acctbal": null
 },
 {
 "c_custkey": 39416,
@@ -349,7 +349,7 @@
 "c_nationkey": 8,
 "c_name": "Customer#000035536",
 "c_phone": "296-796-3087",
-"c_acctbal": -729.57
+"c_acctbal": null
 },
 {
 "c_custkey": 143643,

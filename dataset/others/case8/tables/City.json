@@ -187,7 +187,7 @@
       "city_code": "DEL",
       "city_name": "Delhi",
       "state": "DE",
-      "country": "INDIA",
+      "country": null,
       "latitude": 28.617,
       "longitude": 77.217
     },

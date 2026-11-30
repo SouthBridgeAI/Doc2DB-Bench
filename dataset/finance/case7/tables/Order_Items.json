@@ -21,7 +21,7 @@
       "order_item_id": 4,
       "order_id": 15,
       "product_id": 2,
-      "order_quantity": "male"
+      "order_quantity": null
     },
     {
       "order_item_id": 5,
